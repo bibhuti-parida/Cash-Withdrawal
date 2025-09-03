@@ -1,3 +1,35 @@
+# Cash Withdrawal App
+
+[Live Demo](https://cashremoval.ccbp.tech/)
+
+A simple React app that simulates a cash withdrawal interface. Users can click denominations to reduce their account balance and see the updated value in real-time.
+
+---
+
+##  Key Features
+
+- **Dynamic Balance Display** – Shows the current balance and updates it when denominations are clicked.
+- **Reusable Components** – Includes a `CashWithdrawal` container component and a `DenominationItem` button component.
+- **Clean Styling** – Uses CSS modules (or plain CSS) for scoped and maintainable styles.
+- **Error-Free Builds** – Fixed issues like proper import formatting, correct `className` usage, consistent spacing, and functional component structure.
+
+---
+
+##  Live Demo
+
+Try it out here: [https://cashremoval.ccbp.tech/](https://cashremoval.ccbp.tech/)
+
+---
+
+##  Installation & Running Locally
+
+1. **Clone your repo:**
+
+   ```bash
+   git clone https://github.com/bibhuti-parida/Cash-Withdrawal.git
+   cd Cash-Withdrawal
+
+
 In this project, let's build a **Cash Withdrawal** app by applying the concepts we have learned till now.
 
 ### Refer to the image below:
