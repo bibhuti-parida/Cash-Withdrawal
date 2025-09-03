@@ -1,0 +1,30 @@
+/* Write your CSS here */
+/* List item container */
+.denomination-item {
+  display: inline-block;
+  width: 45%; /* Two buttons per row */
+  text-align: center;
+}
+
+/* Button styling */
+.denomination-btn {
+  width: 100%;
+  background-color: #2c2c54; /* Dark purple button */
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 500;
+  padding: 10px 0;
+  border: 1px solid #5a5a89;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+/* Hover effect */
+.denomination-btn:hover {
+  background-color: #3e3e78;
+  transform: scale(1.05);
+}
+

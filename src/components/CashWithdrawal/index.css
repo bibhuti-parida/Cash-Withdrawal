@@ -1,0 +1,94 @@
+/* Write your CSS here */
+/* Main App Container */
+.app-container {
+  background-color: #0a0a23; /* Dark background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Withdraw Card */
+.withdraw-card {
+  background-color: #1a1a3f; /* Dark purple card */
+  padding: 24px;
+  border-radius: 12px;
+  width: 620px;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* User Details */
+.user-details {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-icon {
+  background-color: #5a5a89;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* Circle shape */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 38px;
+  margin-right: 12px;
+}
+
+.user-details h1 {
+  font-size: 38px;
+  margin: 0;
+}
+
+/* Balance Section */
+.balance-section {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  font-size: 24px;
+  color: #c7c7e5;
+  margin: 0;
+}
+
+.balance-amount {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.balance-text {
+  font-size: 12px;
+  color: #a0a0d2;
+}
+
+/* Withdraw Section */
+.withdraw-section {
+  margin-top: 20px;
+}
+
+.withdraw-paragraph {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.choose-label {
+  font-size: 12px;
+  color: #a0a0d2;
+  margin-bottom: 10px;
+}
+
+/* Denominations List */
+.denoinations-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
