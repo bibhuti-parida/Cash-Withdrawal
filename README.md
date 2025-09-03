@@ -1,7 +1,5 @@
 # Cash Withdrawal App
 
-[Live Demo](https://cashremoval.ccbp.tech/)
-
 A simple React app that simulates a cash withdrawal interface. Users can click denominations to reduce their account balance and see the updated value in real-time.
 
 ---
